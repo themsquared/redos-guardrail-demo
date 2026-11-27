@@ -1,5 +1,7 @@
 # redos-guardrail-demo
 
+> 📖 **Read the write-up:** [Two ReDoS Bugs Were Hiding in Pydantic AI's Own Safety Features](https://webofmike.com/pydantic-ai-harness-redos/)
+
 A stdlib-only, 60-second reproduction of why a regex-based safety feature
 can itself be a denial-of-service vector — the shape of bug behind two
 real, high-severity advisories disclosed 2026-11-17 against
